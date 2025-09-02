@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sound Wave Simulation</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="header">
+        <img src="assets/images/logo.png" alt="Logo">
+        <h1>Sound Wave Simulator</h1>
+    </div>
+
+    <div class="controls">
+        <button id="startBtn">Start Simulation</button>
+        <button id="stopBtn">Stop Simulation</button>
+    </div>
+
+    <div class="simulation-area">
+        <div class="panel-container">
+            <div class="panel-wrapper">
+                <div class="monitor-panel left-panel">
+                    <h3>Material Properties</h3>
+                    <div class="property-display">
+                        <div id="mediumDisplay1">Medium 1: None</div>
+                        <div>B: <span id="bValue1">0</span> GPa</div>
+                        <div>P: <span id="pValue1">0</span> kPa</div>
+                        <div>V: <span id="vValue1">0</span> cm³</div>
+                    </div>
+                </div>
+                
+                <div class="panel">
+                    <label for="medium1">
+                        <span id="currentEmoji1">🌬️</span> Medium 1
+                    </label>
+                    <select id="medium1">
+                        <option value="air">🌬️ Air</option>
+                        <option value="water">🌊 Water</option>
+                        <option value="steel">🔩 Steel</option>
+                    </select>
+                    <canvas id="combo1"></canvas>
+                    <div class="info-icon" id="info1">i
+                        <div class="tooltip" id="tooltip1"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel-wrapper">
+                <div class="panel">
+                    <label for="medium2">
+                        <span id="currentEmoji2">🌊</span> Medium 2
+                    </label>
+                    <select id="medium2">
+                        <option value="air">🌬️ Air</option>
+                        <option value="water">🌊 Water</option>
+                        <option value="steel">🔩 Steel</option>
+                    </select>
+                    <canvas id="combo2"></canvas>
+                    <div class="info-icon" id="info2">i
+                        <div class="tooltip" id="tooltip2"></div>
+                    </div>
+                </div>
+                
+                <div class="monitor-panel right-panel">
+                    <h3>Material Properties</h3>
+                    <div class="property-display">
+                        <div id="mediumDisplay2">Medium 2: None</div>
+                        <div>B: <span id="bValue2">0</span> GPa</div>
+                        <div>P: <span id="pValue2">0</span> kPa</div>
+                        <div>V: <span id="vValue2">0</span> cm³</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="reset-container">
+            <button id="resetBtn" class="reset-btn">Reset Simulation</button>
+        </div>
+    </div>
+    <footer>
+        Sound Wave Simulator © 2025 | Swecha internship
+    </footer>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
